@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PhenoGuard</string>
+    <string name="app_tagline">Privacy-First Digital Behavioral Wellbeing</string>
+    <string name="widget_description">Shows today\'s risk tier and screen time at a glance.</string>
+</resources>

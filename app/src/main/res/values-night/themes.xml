@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches DarkPalette.canvas so the cold-start frame has no flash. -->
+    <style name="Theme.PhenoGuard" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#12151A</item>
+        <item name="android:statusBarColor">#12151A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#12151A</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

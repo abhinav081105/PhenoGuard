@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- HUD scan corner brackets -->
+    <path
+        android:pathData="M21,32 L21,21 L32,21"
+        android:strokeColor="#5AD4F4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M76,21 L87,21 L87,32"
+        android:strokeColor="#5AD4F4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M87,76 L87,87 L76,87"
+        android:strokeColor="#5AD4F4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M32,87 L21,87 L21,76"
+        android:strokeColor="#5AD4F4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Faint full track ring -->
+    <path
+        android:pathData="M54,78 A24,24 0 1 1 54,30 A24,24 0 1 1 54,78"
+        android:strokeColor="#1C2B47"
+        android:strokeWidth="2.5" />
+
+    <!-- Deep Space scan arc (violet) -->
+    <path
+        android:pathData="M66,33.2 A24,24 0 1 1 35.6,69.4"
+        android:strokeColor="#8B7CFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- Arc end cap + start dot -->
+    <path
+        android:fillColor="#5AD4F4"
+        android:pathData="M35.6,69.4 m-4,0 a4,4 0 1 1 8,0 a4,4 0 1 1 -8,0" />
+    <path
+        android:fillColor="#8B7CFF"
+        android:pathData="M66,33.2 m-3,0 a3,3 0 1 1 6,0 a3,3 0 1 1 -6,0" />
+
+    <!-- Heartbeat pulse -->
+    <path
+        android:pathData="M43,54 L48,54 L51,48 L55,60 L58,54 L65,54"
+        android:strokeColor="#E8EDF7"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#5AD4F4"
+        android:pathData="M43,54 m-2.5,0 a2.5,2.5 0 1 1 5,0 a2.5,2.5 0 1 1 -5,0" />
+</vector>

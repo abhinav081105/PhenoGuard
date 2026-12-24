@@ -1,0 +1,166 @@
+{
+  "seed": 42,
+  "samples": 5000,
+  "split": {
+    "train": 4000,
+    "test": 1000
+  },
+  "feature_names": [
+    "total_mins",
+    "night_ratio",
+    "midnight_mins",
+    "heavy_app_ratio",
+    "switch_velocity_10m",
+    "rapid_bounce_ratio",
+    "slouch_score",
+    "risky_streak"
+  ],
+  "class_names": [
+    "HEALTHY",
+    "GOOD",
+    "RISKY",
+    "NEEDS_ACTION"
+  ],
+  "results": [
+    {
+      "model": "A) Rule-Based Heuristic",
+      "accuracy": 0.491,
+      "macro_precision": 0.5906385487978071,
+      "macro_recall": 0.4976290257992126,
+      "macro_f1": 0.44167328637513037,
+      "model_size_kb": 0.0,
+      "inference_latency_ms": 0.005250500000784086,
+      "confusion_matrix": [
+        [
+          39,
+          139,
+          96,
+          0
+        ],
+        [
+          0,
+          54,
+          205,
+          4
+        ],
+        [
+          0,
+          0,
+          117,
+          65
+        ],
+        [
+          0,
+          0,
+          0,
+          281
+        ]
+      ]
+    },
+    {
+      "model": "B) Logistic Regression",
+      "accuracy": 0.892,
+      "macro_precision": 0.8822224280089449,
+      "macro_recall": 0.8816070268709263,
+      "macro_f1": 0.8817888240576714,
+      "model_size_kb": 0.140625,
+      "inference_latency_ms": 0.26893050000126095,
+      "confusion_matrix": [
+        [
+          259,
+          15,
+          0,
+          0
+        ],
+        [
+          7,
+          244,
+          12,
+          0
+        ],
+        [
+          1,
+          12,
+          139,
+          30
+        ],
+        [
+          0,
+          2,
+          29,
+          250
+        ]
+      ]
+    },
+    {
+      "model": "C) Random Forest",
+      "accuracy": 0.934,
+      "macro_precision": 0.9359157410196463,
+      "macro_recall": 0.9280549162026768,
+      "macro_f1": 0.9311796951795666,
+      "model_size_kb": 3986.25,
+      "inference_latency_ms": 24.61396799999875,
+      "confusion_matrix": [
+        [
+          254,
+          20,
+          0,
+          0
+        ],
+        [
+          11,
+          244,
+          7,
+          1
+        ],
+        [
+          1,
+          15,
+          158,
+          8
+        ],
+        [
+          0,
+          2,
+          1,
+          278
+        ]
+      ]
+    },
+    {
+      "model": "D) Compact MLP (TFLite export)",
+      "accuracy": 0.929,
+      "macro_precision": 0.9333450955708307,
+      "macro_recall": 0.9229366204696043,
+      "macro_f1": 0.9261599071820654,
+      "model_size_kb": 4.546875,
+      "inference_latency_ms": 0.06545150000192734,
+      "confusion_matrix": [
+        [
+          243,
+          31,
+          0,
+          0
+        ],
+        [
+          6,
+          253,
+          4,
+          0
+        ],
+        [
+          0,
+          11,
+          156,
+          15
+        ],
+        [
+          0,
+          0,
+          4,
+          277
+        ]
+      ]
+    }
+  ]
+}

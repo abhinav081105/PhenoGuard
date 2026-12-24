@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "513875452715",
+    "project_id": "phenogaurd",
+    "storage_bucket": "phenogaurd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513875452715:android:ddd025d7abb98731db1b6e",
+        "android_client_info": {
+          "package_name": "com.phenoguard.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1uIRiWUAX5SuwhQw9AftBisfE2DpOH7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513875452715:android:a11111111111111111111",
+        "android_client_info": {
+          "package_name": "com.phenoguard.parent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1uIRiWUAX5SuwhQw9AftBisfE2DpOH7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513875452715:android:b22222222222222222222",
+        "android_client_info": {
+          "package_name": "com.phenoguard.child"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1uIRiWUAX5SuwhQw9AftBisfE2DpOH7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

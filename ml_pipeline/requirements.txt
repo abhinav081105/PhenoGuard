@@ -1,0 +1,5 @@
+﻿# ml_pipeline requirements
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+flatbuffers>=24.3
